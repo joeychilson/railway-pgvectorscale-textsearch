@@ -3,7 +3,7 @@
 # point-in-time recovery, and Railway's volume checks.
 
 # renovate: datasource=docker packageName=ghcr.io/railwayapp-templates/postgres-ssl depName=PostgreSQL
-ARG POSTGRES_VERSION=18.7@sha256:e1f424ef9c3f58f82ca28d58509384e9a124f73dec3c34e9e7c251e4627fa405
+ARG POSTGRES_VERSION=18.7@sha256:58db2cf85929b832458a19d6b6f2cde349726cc4bcddc04fcef529cca9de5d63
 # renovate: datasource=github-tags packageName=pgvector/pgvector depName=pgvector extractVersion=^v(?<version>.+)$
 ARG PGVECTOR_VERSION=0.8.7
 # renovate: datasource=github-releases packageName=timescale/pgvectorscale depName=pgvectorscale
