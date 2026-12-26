@@ -5,7 +5,7 @@
 # renovate: datasource=docker packageName=ghcr.io/railwayapp-templates/postgres-ssl depName=PostgreSQL
 ARG POSTGRES_VERSION=18.7@sha256:71bf6d11a3015fccb5869c22f851c664803309dd9792499c6e28f68adb88f8d4
 # renovate: datasource=github-tags packageName=pgvector/pgvector depName=pgvector extractVersion=^v(?<version>.+)$
-ARG PGVECTOR_VERSION=0.8.7
+ARG PGVECTOR_VERSION=1.0.0
 # renovate: datasource=github-releases packageName=timescale/pgvectorscale depName=pgvectorscale
 ARG PGVECTORSCALE_VERSION=0.9.1
 # renovate: datasource=github-releases packageName=timescale/pg_textsearch depName=pg_textsearch extractVersion=^v(?<version>.+)$
